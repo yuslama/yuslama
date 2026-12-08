@@ -1,0 +1,15 @@
+.DS_Store
+.DS_Store?
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+.env
+.env.*
+*.p12
+*.mobileprovision
+*.xcconfig
+._*
+__MACOSX/
+.AppleDouble/
+.LSOverride
