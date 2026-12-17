@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120">
+  <title>Swift, SwiftUI, Xcode, Python, PostgreSQL and Git</title>
+  <rect width="1000" height="120" fill="#181932"/>
+  <g transform="translate(56 16)" fill="#ff8d71">
+    <path d="M2 16L28 32 10 9 38 29Q44 20 33 1Q55 16 49 36Q55 42 54 52Q46 43 38 48Q16 57 0 33Q14 44 28 39Z"/>
+  </g>
+  <g transform="translate(222 15)" fill="none" stroke-width="4" stroke-linejoin="round">
+    <path stroke="#a685ec" d="M2 38L28 52 54 38M2 27L28 41 54 27"/>
+    <path stroke="#ffcf91" d="M2 16L28 2 54 16 28 30Z"/>
+  </g>
+  <g transform="translate(389 15)">
+    <path fill="#b799ef" d="M2 2H54V54H2Z"/>
+    <path stroke="#423164" stroke-width="4" d="M6 36H50M10 49L31 7M26 7L47 49"/>
+    <path stroke="#fff4ce" stroke-width="7" d="M15 50L40 14M28 5L51 21"/>
+  </g>
+  <g transform="translate(556 15)">
+    <path id="snake" fill="#a997ff" fill-rule="evenodd" d="M14 16V9Q14 1 28 1T42 9V20Q42 27 35 27H20Q11 27 11 37V41H8Q1 41 1 29T8 18H28V16ZM20 8a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/>
+    <path transform="rotate(180 28 28)" fill="#ffca7b" fill-rule="evenodd" d="M14 16V9Q14 1 28 1T42 9V20Q42 27 35 27H20Q11 27 11 37V41H8Q1 41 1 29T8 18H28V16ZM20 8a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/>
+  </g>
+  <g transform="translate(722 15)" stroke="#b799ef" stroke-width="4" fill="none">
+    <ellipse cx="28" cy="11" rx="22" ry="9"/>
+    <path d="M6 11V43C6 56 50 56 50 43V11M6 27C6 40 50 40 50 27"/>
+  </g>
+  <g transform="translate(889 15)">
+    <path fill="#ff8d71" d="M28 0L56 28 28 56 0 28Z"/>
+    <path stroke="#181932" stroke-width="4" d="M15 12L40 37M27 24V42"/>
+    <g fill="#181932"><circle cx="27" cy="24" r="5"/><circle cx="40" cy="37" r="5"/><circle cx="27" cy="42" r="5"/></g>
+  </g>
+  <g font-family="Menlo,Consolas,monospace" font-size="21" fill="#fff4ce" text-anchor="middle">
+    <text x="84" y="100">Swift</text><text x="250" y="100">SwiftUI</text><text x="417" y="100">Xcode</text>
+    <text x="584" y="100">Python</text><text x="750" y="100">PostgreSQL</text><text x="917" y="100">Git</text>
+  </g>
+</svg>
