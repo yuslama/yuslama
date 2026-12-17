@@ -29,6 +29,15 @@ jobs:
               }
             }
           }' | python3 scripts/activity.py > dist/activity.svg
+      - name: Read 2026 contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='{user(login:"yuslama"){
+            contributionsCollection(from:"2026-01-01T00:00:00Z",to:"2026-12-31T23:59:59Z"){
+              contributionCalendar{weeks{contributionDays{date contributionCount}}}
+            }
+          }}' | python3 scripts/year.py > dist/year.svg
       - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: yuslama
@@ -38,7 +47,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f dist/activity.svg dist/snake.svg
+          git add -f dist/activity.svg dist/snake.svg dist/year.svg
           tree=$(git write-tree --prefix=dist/)
           parents=()
           if git ls-remote --exit-code origin refs/heads/activity; then
