@@ -29,15 +29,16 @@ jobs:
               }
             }
           }' | python3 scripts/activity.py > dist/activity.svg
-      - name: Read 2026 contributions
+      - name: Refresh original streak card with 2026 total
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          curl --fail --silent --show-error --location --retry 3 --max-time 60 'https://streak-stats.demolab.com?user=yuslama&hide_border=true&background=181932&ring=FFA371&fire=E56A7C&currStreakNum=FFF4CE&sideNums=FFF4CE&currStreakLabel=FFA371&sideLabels=B799EF&dates=E0C9ED&disable_animations=true' > /tmp/streak.svg
           gh api graphql -f query='{user(login:"yuslama"){
             contributionsCollection(from:"2026-01-01T00:00:00Z",to:"2026-12-31T23:59:59Z"){
               contributionCalendar{weeks{contributionDays{date contributionCount}}}
             }
-          }}' | python3 scripts/year.py > dist/year.svg
+          }}' | python3 scripts/year.py /tmp/streak.svg > dist/year.svg
       - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: yuslama
