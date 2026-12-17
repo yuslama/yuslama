@@ -1,40 +1,15 @@
-"""Render the last 12 seven-day periods using only GitHub's signed-out calendar."""
-from datetime import datetime, timedelta, timezone
-from html.parser import HTMLParser
-from pathlib import Path
-from urllib.request import urlopen
+"""Read GitHub GraphQL contributionCalendar JSON and emit the rolling chart."""
+import json
+import sys
+from datetime import date, timedelta
 
 DAY = timedelta(days=1)
-
-
-class Calendar(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.dates = {}
-        self.counts = {}
-        self.target = None
-
-    def handle_starttag(self, tag, attrs):
-        fields = dict(attrs)
-        if tag == "td" and "data-date" in fields:
-            self.dates[fields["id"]] = fields["data-date"]
-        if tag == "tool-tip":
-            self.target = fields.get("for")
-
-    def handle_endtag(self, tag):
-        if tag == "tool-tip":
-            self.target = None
-
-    def handle_data(self, data):
-        if self.target in self.dates and " contribution" in data:
-            amount = data.split()[0]
-            self.counts[self.dates[self.target]] = 0 if amount == "No" else int(amount.replace(",", ""))
 
 
 def render(counts, end):
     start = end - 83 * DAY
     dates = [start + i * DAY for i in range(84)]
-    # Fail before writing if GitHub changed its markup or returned a partial page.
+    # Fail before writing if the API returned an incomplete calendar.
     daily = [counts[d.isoformat()] for d in dates]
     weekly = [sum(daily[i:i+7]) for i in range(0, 84, 7)]
     weekdays = [sum(n for d, n in zip(dates, daily) if d.weekday() == i) for i in range(7)]
@@ -74,8 +49,7 @@ def render(counts, end):
 
 
 if __name__ == "__main__":
-    calendar = Calendar()
-    with urlopen("https://github.com/users/yuslama/contributions", timeout=30) as response:
-        calendar.feed(response.read().decode())
-    chart = render(calendar.counts, datetime.now(timezone.utc).date() - DAY)
-    Path("assets/activity.svg").write_text(chart, encoding="utf-8")
+    calendar = json.load(sys.stdin)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    counts = {d["date"]: d["contributionCount"]
+              for week in calendar["weeks"] for d in week["contributionDays"]}
+    sys.stdout.write(render(counts, date.fromisoformat(max(counts))))
