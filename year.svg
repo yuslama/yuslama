@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
+<title>2026 GitHub contributions and streaks</title>
+<rect width="495" height="195" rx="5" fill="#181932"/>
+<path d="M165 26V169M330 26V169" stroke="#b799ef" stroke-opacity=".5"/>
+<circle cx="247.5" cy="73" r="38" fill="none" stroke="#ffa371" stroke-width="4"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="82.5" y="82" fill="#fff4ce" font-size="28" font-weight="700">774</text>
+<text x="82.5" y="120" fill="#b799ef" font-size="14">2026 Contributions</text>
+<text x="82.5" y="156" fill="#e0c9ed" font-size="12">Jan 1, 2026 – Present</text>
+<text x="247.5" y="82" fill="#fff4ce" font-size="28" font-weight="700">10</text>
+<text x="247.5" y="120" fill="#ffa371" font-size="14">Current Streak</text>
+<text x="247.5" y="156" fill="#e0c9ed" font-size="12">days</text>
+<text x="412.5" y="82" fill="#fff4ce" font-size="28" font-weight="700">12</text>
+<text x="412.5" y="120" fill="#b799ef" font-size="14">Longest Streak</text>
+<text x="412.5" y="156" fill="#e0c9ed" font-size="12">days in 2026</text>
+</g></svg>
