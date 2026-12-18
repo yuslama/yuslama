@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="324" viewBox="0 0 1000 324">
-<title>25 Sep 2026 – 17 Dec 2026 · 397 contributions  /  35 active days</title>
+<title>26 Sep 2026 – 18 Dec 2026 · 397 contributions  /  35 active days</title>
 <rect width="1000" height="324" fill="#181932"/>
 <g font-family="Menlo,Consolas,monospace" fill="#fff4ce">
 <text x="30" y="41" font-size="24" text-anchor="start" fill="#fff4ce">397 contributions  /  35 active days</text>
-<text x="970" y="40" font-size="19" text-anchor="end" fill="#e0c9ed">25 Sep 2026 – 17 Dec 2026</text>
+<text x="970" y="40" font-size="19" text-anchor="end" fill="#e0c9ed">26 Sep 2026 – 18 Dec 2026</text>
 <rect x="30" y="61" width="940" height="2" fill="#423164"/>
 <text x="30" y="94" font-size="18" text-anchor="start" fill="#ffa371">WEEKLY TOTALS</text>
 <text x="630" y="94" font-size="18" text-anchor="start" fill="#ffa371">BY WEEKDAY</text>
@@ -15,25 +15,25 @@
 <text x="142" y="261" font-size="17" text-anchor="middle" fill="#fff4ce">2</text>
 <rect x="173" y="272" width="32" height="0" fill="#e56a7c"/>
 <text x="189" y="263" font-size="17" text-anchor="middle" fill="#fff4ce">0</text>
-<rect x="220" y="254" width="32" height="18" fill="#e56a7c"/>
-<text x="236" y="245" font-size="17" text-anchor="middle" fill="#fff4ce">15</text>
-<rect x="267" y="264" width="32" height="8" fill="#e56a7c"/>
-<text x="283" y="255" font-size="17" text-anchor="middle" fill="#fff4ce">7</text>
+<rect x="220" y="256" width="32" height="16" fill="#e56a7c"/>
+<text x="236" y="247" font-size="17" text-anchor="middle" fill="#fff4ce">15</text>
+<rect x="267" y="262" width="32" height="10" fill="#e56a7c"/>
+<text x="283" y="253" font-size="17" text-anchor="middle" fill="#fff4ce">9</text>
 <rect x="314" y="270" width="32" height="2" fill="#e56a7c"/>
 <text x="330" y="261" font-size="17" text-anchor="middle" fill="#fff4ce">2</text>
-<rect x="361" y="251" width="32" height="21" fill="#e56a7c"/>
-<text x="377" y="242" font-size="17" text-anchor="middle" fill="#fff4ce">18</text>
+<rect x="361" y="246" width="32" height="26" fill="#e56a7c"/>
+<text x="377" y="237" font-size="17" text-anchor="middle" fill="#fff4ce">24</text>
 <rect x="408" y="140" width="32" height="132" fill="#ffa371"/>
-<text x="424" y="131" font-size="17" text-anchor="middle" fill="#fff4ce">111</text>
-<rect x="455" y="174" width="32" height="98" fill="#e56a7c"/>
-<text x="471" y="165" font-size="17" text-anchor="middle" fill="#fff4ce">82</text>
-<rect x="502" y="213" width="32" height="59" fill="#e56a7c"/>
-<text x="518" y="204" font-size="17" text-anchor="middle" fill="#fff4ce">50</text>
-<rect x="549" y="141" width="32" height="131" fill="#e56a7c"/>
-<text x="565" y="132" font-size="17" text-anchor="middle" fill="#fff4ce">110</text>
+<text x="424" y="131" font-size="17" text-anchor="middle" fill="#fff4ce">120</text>
+<rect x="455" y="200" width="32" height="72" fill="#e56a7c"/>
+<text x="471" y="191" font-size="17" text-anchor="middle" fill="#fff4ce">65</text>
+<rect x="502" y="206" width="32" height="66" fill="#e56a7c"/>
+<text x="518" y="197" font-size="17" text-anchor="middle" fill="#fff4ce">60</text>
+<rect x="549" y="162" width="32" height="110" fill="#e56a7c"/>
+<text x="565" y="153" font-size="17" text-anchor="middle" fill="#fff4ce">100</text>
 <rect x="30" y="272" width="553" height="2" fill="#924881"/>
-<text x="30" y="302" font-size="16" text-anchor="start" fill="#fff4ce">25 Sep</text>
-<text x="583" y="302" font-size="16" text-anchor="end" fill="#fff4ce">17 Dec</text>
+<text x="30" y="302" font-size="16" text-anchor="start" fill="#fff4ce">26 Sep</text>
+<text x="583" y="302" font-size="16" text-anchor="end" fill="#fff4ce">18 Dec</text>
 <text x="630" y="129" font-size="17" text-anchor="start" fill="#fff4ce">Mon</text>
 <rect x="678" y="116" width="224" height="13" fill="#ffa371"/>
 <text x="970" y="129" font-size="17" text-anchor="end" fill="#fff4ce">87</text>
